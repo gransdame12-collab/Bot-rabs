@@ -1,3 +1,2 @@
-python-telegram-bot[job-queue]>=20.0
-aiohttp
-
+aiogram>=3.4,<4.0
+aiosqlite>=0.19
