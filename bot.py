@@ -22,8 +22,8 @@ from telegram.ext import (ApplicationBuilder, CommandHandler, MessageHandler,
                           ContextTypes, filters)
 
 # ==================== НАСТРОЙКИ ====================
-TOKEN = "ВСТАВЬ_ТОКЕН_ОТ_BOTFATHER"   # токен от @BotFather
-LEADER_ID = 0                         # твой Telegram ID (узнать: /id у своего бота)
+TOKEN = "9290386868:AAFB1c_pcO4TIWIK1EnLebzuZqdqs8W8FDA"   # токен от @BotFather
+LEADER_ID = 7305669560                         # твой Telegram ID (узнать: /id у своего бота)
 
 RUB_PER_POINT = 50_000      # 1 балл = 50 000 игровых рублей
 MIN_WITHDRAW = 500_000      # минимальная сумма вывода
